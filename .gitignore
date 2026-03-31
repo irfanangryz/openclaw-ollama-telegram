@@ -1,0 +1,16 @@
+# OpenClaw local data (contains tokens and private config)
+.openclaw/
+
+# Config files with secrets
+config.yaml
+config.json
+*.env
+.env*
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
